@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Estad&#237;sticas de GitHub de Anyell Mendoza, Rank: C+</title>
-        <desc id="descId">Estrellas totales: 0, Commits totales  : 389, PRs totales: 39, Issues totales: 0, Contribuciones en (el a&#241;o pasado): 0</desc>
+        <desc id="descId">Estrellas totales: 0, Commits totales  : 390, PRs totales: 40, Issues totales: 0, Contribuciones en (el a&#241;o pasado): 0</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 209.2029188223551;
+        stroke-dashoffset: 208.67699241547473;
       }
     }
   
@@ -191,7 +191,7 @@
         x="274.01"
         y="12.5"
         data-testid="commits"
-      >389</text>
+      >390</text>
     </g>
   </g><g transform="translate(0, 40)">
     <g class="stagger" style="animation-delay: 750ms" transform="translate(25, 0)">
@@ -206,7 +206,7 @@
         x="274.01"
         y="12.5"
         data-testid="prs"
-      >39</text>
+      >40</text>
     </g>
   </g><g transform="translate(0, 60)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
